@@ -1,14 +1,14 @@
 Welcome to the first edition of The EEG Newsletter!
 
-This is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. The newsletter is released every two weeks on Tuesdays. 
+This is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. If you have news you would like me to share here you can email me at raquel dot london at ugent dot be.
 
 ## In this edition:
 
-[Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research)<br/>
+[Classic paper - Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research)<br/>
 [Q&A - Which taper should I use?](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#qa---which-taper-should-i-use)<br/>
 [Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
 
-### Do's and don'ts in ERP research
+### Classic paper - Do's and don'ts in ERP research
 
 When conducting an EEG study, there is a daunting amount of decisions to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
 <details><summary>keep reading...
