@@ -1,1 +1,32 @@
 Welcome to the first edition of The EEG Newsletter!
+
+This is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. The newsletter is released every two weeks on Tuesdays. 
+
+## In this edition:
+
+[Do's and don'ts in ERP research](dos-and-donts-in-erp-research)<br/>
+Q&A - Which taper should I use?<br/>
+Upcoming events<br/>
+
+### Do's and don'ts in ERP research.
+
+When getting ready to conduct your first EEG study, there is a daunting amount of decisions to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of conducting and publishing ERP studies is a great place to start.<br/>
+
+Picton, T. W., Bentin, S., Berg, P., Donchin, E., Hillyard, S. A., Johnson, R., ... & Taylor, M. J. (2000). Guidelines for using human event-related potentials to study cognition: recording standards and publication criteria. Psychophysiology, 37(2), 127-152.<br/>
+
+There is one particular point I think is worth highlighting:<br/>
+
+“The Hypotheses of the Experiment(s) Should Be Stated Clearly 
+Specific hypotheses and predictions about the experimental results must be derived from the rationale. (…) Although true for all areas of research, loosely motivated “shots in the dark” are particularly dangerous in studies in which data are abundant. The overwhelming amount of ERP data along the time and scalp-distribution dimensions can easily lead to incorrect post hoc conclusions based on trial-and-error analyses of multiple time epochs and electrode sites. (…) Hypotheses should therefore describe particular ERP measurements (e.g., that the experimental manipulation will increase the latency of the P300 wave) rather than nonspecific ERP changes (e.g., that the experimental manipulation will change the ERP in some way).”
+
+### Q&A - Which taper should I use?
+
+I recently was asked which taper would be best for time-frequency analysis with a focus on frequencies below 30 Hz. There are a number of different tapers available in toolboxes such as Fieldtrip, Eeglab, MNE etc. and often a particular taper is used as a default when calling time-frequency functions in these toolboxes. While the default will probably work fine in most cases, I think it can be worth checking whether another type of taper could be better.
+
+Complex wavelet convolution (where the signal is convolved with a wavelet created by multiplying a sinewave with a Gaussian taper) is very temporally precise. But, there is a trade-off at play. If the effect is jittered across trials, this temporal precision might make it difficult to find this effect if there is very little overlap in time across trials. The risk of this happening is smaller for lower frequencies, since lower frequency dynamics play our over longer time-frames, while higher frequency events can appear and disappear much faster. So, especially when working with higher frequencies, people often choose to use the multitaper method:
+
+Sources: <br/>
+[Video on multitaper](https://www.youtube.com/watch?v=qIlVpZB4u8A&list=PLn0OLiymPak3jjr0hHI9OFXuQyPBQlFdk&index=4) by [Mike X. Cohen](https://mikexcohen.com/) <br/>
+
+https://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis/<br/>
+https://www.fieldtriptoolbox.org/example/effects_of_tapering/<br/>
