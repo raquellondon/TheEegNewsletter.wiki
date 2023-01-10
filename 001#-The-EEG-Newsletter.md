@@ -37,8 +37,15 @@ Sources: <br/>
 
 https://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis/<br/>
 https://www.fieldtriptoolbox.org/example/effects_of_tapering/<br/>
-</p>
-</details>
 
 ### Upcoming Events
 
+Jan 19th at 15:00 (CCN talk: room 4.2, Dunant 2) 
+**Remi Gau** will speak about brain imaging data structure (BIDS) for MRI and EEG data.  
+<details><summary>read the abstract</summary><p>
+The brain imaging data structure (BIDS) is fast becoming the main standard to organize raw neuroimaging data. Having your data in BIDS offers many downstream advantages to users: use of standardized pipelines, facilitate data sharing and reuse… But getting your data to be BIDS compliant can also be source of much frustration. Especially when it is the first time you are dealing with neuroimaging data. 
+This talk aims to reduce that frustration by:
+1.	Giving a quick overview of the data management principles that underpin BIDS. Remembering and following a rule is always easier when you understand why the rule was put in place: so I will spend a bit of time explaining the reason why BIDS is structured the way it is. 
+2.	Giving pointers and tips to convert and validate your datasets. Using automated BIDS converters is recommended, but It can be hard to know which one to use. I will try to give pointers to help you choose and get started.
+</p>
+</details>
