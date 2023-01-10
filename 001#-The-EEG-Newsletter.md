@@ -4,7 +4,7 @@ This is where I share news about events happening in our community of EEG resear
 
 ## In this edition:
 
-[Do's and don'ts in ERP research](dos-and-donts-in-erp-research)<br/>
+[Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research)<br/>
 Q&A - Which taper should I use?<br/>
 Upcoming events<br/>
 
