@@ -10,7 +10,7 @@ This is where I share news about events happening in our community of EEG resear
 
 ### Do's and don'ts in ERP research
 
-When getting ready to conduct your first EEG study, there is a daunting amount of decisions to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of conducting and publishing ERP studies is a great place to start. 
+When conducting an EEG study, there is a daunting amount of decisions to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
 <details><summary>keep reading...
 </summary>
 <p>
@@ -41,3 +41,4 @@ https://www.fieldtriptoolbox.org/example/effects_of_tapering/<br/>
 </details>
 
 ### Upcoming Events
+
