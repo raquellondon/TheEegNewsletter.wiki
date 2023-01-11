@@ -1,6 +1,6 @@
 Welcome to the first edition of The EEG Newsletter!
 
-This is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. If you have news you would like me to share here you can email me at raquel dot london at ugent dot be.
+This is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. If you have news you would like to share here you can email me at raquel dot london at ugent dot be.
 
 ## In this edition:
 
@@ -19,7 +19,7 @@ When conducting an EEG study, many decisions have to be made. While there is usu
 [Picton, T. W., Bentin, S., Berg, P., Donchin, E., Hillyard, S. A., Johnson, R., ... & Taylor, M. J. (2000). Guidelines for using human event-related potentials to study cognition: recording standards and publication criteria. Psychophysiology, 37(2), 127-152.](https://onlinelibrary.wiley.com/doi/epdf/10.1111/1469-8986.3720127)
 <br/>
 
-My favorite paragraph:<br/>
+#### My favorite paragraph:<br/>
 
 “The Hypotheses of the Experiment(s) Should Be Stated Clearly <br/>
 Specific hypotheses and predictions about the experimental results must be derived from the rationale. (…) Although true for all areas of research, loosely motivated “shots in the dark” are particularly dangerous in studies in which data are abundant. The overwhelming amount of ERP data along the time and scalp-distribution dimensions can easily lead to incorrect post hoc conclusions based on trial-and-error analyses of multiple time epochs and electrode sites. (…) Hypotheses should therefore describe particular ERP measurements (e.g., that the experimental manipulation will increase the latency of the P300 wave) rather than nonspecific ERP changes (e.g., that the experimental manipulation will change the ERP in some way).”
@@ -33,7 +33,8 @@ There are a number of different tapers available in toolboxes such as Fieldtrip,
 </summary>
 <p>
 
-Some of the most common methods for time-frequency analysis use a single taper to avoid [spectral leakage](https://en.wikipedia.org/wiki/Spectral_leakage) caused by windowing. These methods have good to excellent temporal precision, but this comes with a potential cost. If the effect of interest is short-lived and not exactly time-locked across trials, it might not show up in the spectrum averaged over trials. For lower frequency dynamics, this risk is low, since they tend to play our over longer time-frames, but higher frequency events can appear and disappear much faster. When working with higher frequencies, the [multitaper](https://en.wikipedia.org/wiki/Multitaper) method might be an option to consider. A sequence of orthogonal tapers (Slepian sequence or discrete prolate spheroidal sequences (DPSS)) is used that each enhance and attenuate different timepoints along the data segment. An FFT is computed for the same segment using each of the tapers in the sequence. Since the DPSS tapers are uncorrelated, the tapered segments can be treated as independent trials of the same condition, and averaged together for one final resulting spectrum. This method offers lower temporal precision, but increases the probability of finding effects that are short-lived and not precisely time-locked. 
+Some of the most common methods for time-frequency analysis use a single taper to avoid [spectral leakage](https://en.wikipedia.org/wiki/Spectral_leakage) caused by windowing. These methods have good to excellent temporal precision, but this comes with a potential cost. If the effect of interest is short-lived and not exactly time-locked across trials, it might not show up in the spectrum averaged over trials. For lower frequency dynamics, this risk is low, since they tend to play our over longer time-frames, but higher frequency events can appear and disappear much faster. <br/> 
+When working with higher frequencies, the [multitaper](https://en.wikipedia.org/wiki/Multitaper) method might be an option to consider. A sequence of orthogonal tapers (Slepian sequence or discrete prolate spheroidal sequences (DPSS)) is used where each enhances and attenuates different timepoints along the data segment. An FFT is computed for the same segment using each of the tapers in the sequence. Since the DPSS tapers are uncorrelated, the tapered segments can be treated as independent trials of the same condition, and averaged together for one final resulting spectrum. This method offers lower temporal precision, but increases the probability of finding high-frequency effects that are short-lived and not precisely time-locked. 
 
 ![Prerau MJ, Bianchi MT, Brown RE, Ellenbogen JM, Patrick PL. Sleep Neurophysiological Dynamics Through the Lens of Multitaper Spectral Analysis. Physiology (Bethesda). 2017 Jan;32(1):60-92. Review. PubMed PMID: 27927806.](https://camo.githubusercontent.com/67bfbd955460754cb2ac061a67231fcbd9ea590be49a7132d3145b2d1c221b07/68747470733a2f2f7072657261752e6277682e686172766172642e6564752f696d616765732f6d756c746974617065725f6469616772616d2e706e67)
 
