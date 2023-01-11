@@ -4,7 +4,7 @@ This is where I share news about events happening in our community of EEG resear
 
 ## In this edition:
 
-[Resources - Lectures from the Practical (M)EEG training]()<br/>
+[Resources - Lectures from the Practical (M)EEG training](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter/_edit#resources---lectures-from-the-practical-meeg-training)<br/>
 [Classic paper - Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research) <br/>
 [Q&A - Should I use a multitaper?](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#qa---which-taper-should-i-use)<br/>
 [Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
@@ -12,7 +12,7 @@ This is where I share news about events happening in our community of EEG resear
 
 ### Resources - Lectures from the Practical (M)EEG training
 
-Last December, Mengqiao Chai and I participated in the [PracticalMEEG2022](http://practicalmeeg2022.org/) workshop in Aix-en-Provence. The plenary lectures from this workshop are now online:<br/>
+Last December, Mengqiao Chai and I participated in the [PracticalMEEG2022](http://practicalmeeg2022.org/) workshop in Aix-en-Provence. It was fun, and I highly recommend this workshop for people relatively new to (M)EEG analysis. The plenary lectures from this edition are now online:<br/>
 
 [Maximilien Chaumon - Good practice in (M)EEG research](https://www.youtube.com/watch?v=JU3pJFvKC2A)<br/>
 [Johanna Wagner - Importing, cleaning and preprocessing data](https://www.youtube.com/watch?v=FSbC78koI0w)<br/>
