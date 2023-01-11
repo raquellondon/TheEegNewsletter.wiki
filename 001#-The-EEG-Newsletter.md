@@ -37,6 +37,8 @@ Some of the most common methods for time-frequency analysis use a single taper t
 
 ![Prerau MJ, Bianchi MT, Brown RE, Ellenbogen JM, Patrick PL. Sleep Neurophysiological Dynamics Through the Lens of Multitaper Spectral Analysis. Physiology (Bethesda). 2017 Jan;32(1):60-92. Review. PubMed PMID: 27927806.](https://camo.githubusercontent.com/67bfbd955460754cb2ac061a67231fcbd9ea590be49a7132d3145b2d1c221b07/68747470733a2f2f7072657261752e6277682e686172766172642e6564752f696d616765732f6d756c746974617065725f6469616772616d2e706e67)
 
+Image from [Prerau et al. (2017)](Prerau MJ, Bianchi MT, Brown RE, Ellenbogen JM, Patrick PL. Sleep Neurophysiological Dynamics Through the Lens of Multitaper Spectral Analysis. Physiology (Bethesda). 2017 Jan;32(1):60-92. Review. PubMed PMID: 27927806.)
+
 For more details: <br/>
 [Video on multitaper](https://www.youtube.com/watch?v=qIlVpZB4u8A&list=PLn0OLiymPak3jjr0hHI9OFXuQyPBQlFdk&index=4) by [Mike X. Cohen](https://mikexcohen.com/) <br/>
 https://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis/<br/>
