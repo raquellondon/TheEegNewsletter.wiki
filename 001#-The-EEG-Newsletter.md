@@ -5,7 +5,7 @@ This is where I share news about events happening in our community of EEG resear
 ## In this edition:
 
 [Classic paper - Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research) <br/>
-[Q&A - Which taper should I use?](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#qa---which-taper-should-i-use)<br/>
+[Q&A - Should I use a multitaper?](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#qa---which-taper-should-i-use)<br/>
 [Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
 [Vacancies](https://www.researchgate.net/job/987166_PhD_in_Generating_artificial_EEG_by_combining_AI_and_cognitive_models_10_FTE)
 
@@ -22,7 +22,8 @@ When conducting an EEG study, many decisions have to be made. There is usually n
 #### My favorite paragraph:<br/>
 
 “The Hypotheses of the Experiment(s) Should Be Stated Clearly <br/>
-Specific hypotheses and predictions about the experimental results must be derived from the rationale. (…) Although true for all areas of research, loosely motivated “shots in the dark” are particularly dangerous in studies in which data are abundant. The overwhelming amount of ERP data along the time and scalp-distribution dimensions can easily lead to incorrect post hoc conclusions based on trial-and-error analyses of multiple time epochs and electrode sites. (…) Hypotheses should therefore describe particular ERP measurements (e.g., that the experimental manipulation will increase the latency of the P300 wave) rather than nonspecific ERP changes (e.g., that the experimental manipulation will change the ERP in some way).”
+
+(…) Although true for all areas of research, loosely motivated “shots in the dark” are particularly dangerous in studies in which data are abundant. The overwhelming amount of ERP data along the time and scalp-distribution dimensions can easily lead to incorrect post hoc conclusions based on trial-and-error analyses of multiple time epochs and electrode sites. (…) Hypotheses should therefore describe particular ERP measurements (e.g., that the experimental manipulation will increase the latency of the P300 wave) rather than nonspecific ERP changes (e.g., that the experimental manipulation will change the ERP in some way).”
 </p>
 </details>
 
@@ -33,8 +34,8 @@ Most methods for time-frequency analysis use a single taper to avoid [spectral l
 </summary>
 <p>
 
-Methods such as Morlet wavelet convolution, STFFT, and filter-Hilbert all use a single taper and have a good to excellent temporal precision. This comes with a potential cost. If the effect of interest is short-lived and not exactly time-locked across trials, there is more risk of the events not overlapping in time, which reduces the chance of being visible in the trial-averaged spectrum. For lower frequency dynamics, this risk is low, since they tend to play our over longer time-frames. Higher frequency events, however, can appear and disappear much faster.  <br/> 
-When working with higher frequencies, the [multitaper](https://en.wikipedia.org/wiki/Multitaper) method might be an option to consider. A sequence of orthogonal tapers (Slepian sequence or discrete prolate spheroidal sequences (DPSS)) is used where each enhances and attenuates different timepoints along the data segment. An FFT is computed for the same segment using each of the tapers in the sequence. Since the DPSS tapers are uncorrelated, the tapered segments can be treated as independent trials of the same condition, and averaged together for one final resulting spectrum. This method offers lower temporal precision, but increases the probability of finding high-frequency effects that are short-lived and not precisely time-locked. 
+Common methods such as the [Short-time Fourier transform](https://en.wikipedia.org/wiki/Short-time_Fourier_transform) and [wavelet convolution](https://en.wikipedia.org/wiki/Continuous_wavelet_transform#Applications_of_the_wavelet_transform) use a single taper and have a good to excellent temporal precision. This comes with a potential cost though. If the effect of interest is short-lived and not exactly time-locked across trials, there is risk of the events not overlapping in time, which reduces the chance of being visible in the trial-averaged spectrum. For lower frequency dynamics, this risk is low, since they tend to play our over longer time-frames. Higher frequency events, however, can appear and disappear much faster.  <br/> 
+When working with higher frequencies, the [multitaper](https://en.wikipedia.org/wiki/Multitaper) method might be an option to consider. A sequence of orthogonal tapers ("Slepian sequence" or "discrete prolate spheroidal sequences" (DPSS)) is used where each enhances and attenuates different timepoints along the data segment. An [FFT](https://en.wikipedia.org/wiki/Fast_Fourier_transform) is computed for the same segment using each of the tapers in the sequence. Since the DPSS tapers are uncorrelated, the tapered segments can be treated as independent trials of the same condition, and averaged together for one final resulting spectrum. This method offers lower temporal precision, but increases the probability of finding high-frequency effects that are short-lived and not precisely time-locked. 
 
 ![Prerau MJ, Bianchi MT, Brown RE, Ellenbogen JM, Patrick PL. Sleep Neurophysiological Dynamics Through the Lens of Multitaper Spectral Analysis. Physiology (Bethesda). 2017 Jan;32(1):60-92. Review. PubMed PMID: 27927806.](https://camo.githubusercontent.com/67bfbd955460754cb2ac061a67231fcbd9ea590be49a7132d3145b2d1c221b07/68747470733a2f2f7072657261752e6277682e686172766172642e6564752f696d616765732f6d756c746974617065725f6469616772616d2e706e67)
 
@@ -63,7 +64,7 @@ How to increase the power of your EEG analyses. <br/>
 
 **12-May-23 Anne Keitel (University of Dundee) & Christian Keitel (University of Stirling)** <br/>
 Frequency tagging and neural entrainment. <br/>
-13:00 - 17:00 (EEG Seminar series, Dunant 2)  <br/>
+13:00 - 17:00 (EEG Seminar series, FPPW Dunantlaan 2, Gent)  <br/>
 https://github.com/eeg-ugent/seminars/wiki/EEG-Seminars
 
 ### Vacancies
