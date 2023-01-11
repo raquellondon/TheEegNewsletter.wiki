@@ -4,10 +4,22 @@ This is where I share news about events happening in our community of EEG resear
 
 ## In this edition:
 
+[Resources - Lectures from the Practical (M)EEG training]()<br/>
 [Classic paper - Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research) <br/>
 [Q&A - Should I use a multitaper?](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#qa---which-taper-should-i-use)<br/>
 [Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
 [Vacancies](https://www.researchgate.net/job/987166_PhD_in_Generating_artificial_EEG_by_combining_AI_and_cognitive_models_10_FTE)
+
+### Resources - Lectures from the Practical (M)EEG training
+
+Last December, Mengqiao Chai and I participated in the [PracticalMEEG2022](http://practicalmeeg2022.org/) workshop in Aix-en-Provence. The plenary lectures from this workshop are now online:
+
+[Maximilien Chaumon - Good practice in (M)EEG research](https://www.youtube.com/watch?v=JU3pJFvKC2A)
+[Johanna Wagner - Importing, cleaning and preprocessing data] (https://www.youtube.com/watch?v=FSbC78koI0w)
+[Robert Oostenveld - ERP's and ERF's](https://www.youtube.com/watch?v=P982Y39jANA)
+[Natalie Schaworonkow - Spectral and Time-Frequency Analysis] (https://www.youtube.com/watch?v=BFYu2PemlWM)
+[Britta Westner - Source reconstruction] (https://www.youtube.com/watch?v=kCNpFraJPEY)<br/>
+[Robert Oostenveld - Cluster-based permutation testing] (https://www.youtube.com/watch?v=bvcPzBdmfTM)
 
 ### Classic paper - Do's and don'ts in ERP research
 
