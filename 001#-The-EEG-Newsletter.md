@@ -12,14 +12,14 @@ This is where I share news about events happening in our community of EEG resear
 
 ### Resources - Lectures from the Practical (M)EEG training
 
-Last December, Mengqiao Chai and I participated in the [PracticalMEEG2022](http://practicalmeeg2022.org/) workshop in Aix-en-Provence. The plenary lectures from this workshop are now online:
+Last December, Mengqiao Chai and I participated in the [PracticalMEEG2022](http://practicalmeeg2022.org/) workshop in Aix-en-Provence. The plenary lectures from this workshop are now online:<br/>
 
-[Maximilien Chaumon - Good practice in (M)EEG research](https://www.youtube.com/watch?v=JU3pJFvKC2A)
-[Johanna Wagner - Importing, cleaning and preprocessing data] (https://www.youtube.com/watch?v=FSbC78koI0w)
-[Robert Oostenveld - ERP's and ERF's](https://www.youtube.com/watch?v=P982Y39jANA)
-[Natalie Schaworonkow - Spectral and Time-Frequency Analysis] (https://www.youtube.com/watch?v=BFYu2PemlWM)
-[Britta Westner - Source reconstruction] (https://www.youtube.com/watch?v=kCNpFraJPEY)<br/>
-[Robert Oostenveld - Cluster-based permutation testing] (https://www.youtube.com/watch?v=bvcPzBdmfTM)
+[Maximilien Chaumon - Good practice in (M)EEG research](https://www.youtube.com/watch?v=JU3pJFvKC2A)<br/>
+[Johanna Wagner - Importing, cleaning and preprocessing data](https://www.youtube.com/watch?v=FSbC78koI0w)<br/>
+[Robert Oostenveld - ERP's and ERF's](https://www.youtube.com/watch?v=P982Y39jANA)<br/>
+[Natalie Schaworonkow - Spectral and Time-Frequency Analysis](https://www.youtube.com/watch?v=BFYu2PemlWM)<br/>
+[Britta Westner - Source reconstruction](https://www.youtube.com/watch?v=kCNpFraJPEY)<br/>
+[Robert Oostenveld - Cluster-based permutation testing](https://www.youtube.com/watch?v=bvcPzBdmfTM)<br/>
 
 ### Classic paper - Do's and don'ts in ERP research
 
