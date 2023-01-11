@@ -4,21 +4,22 @@ This is where I share news about events happening in our community of EEG resear
 
 ## In this edition:
 
-[Classic paper - Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research)<br/>
+[Classic paper - Do's and don'ts in ERP research](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#dos-and-donts-in-erp-research) 
 [Q&A - Which taper should I use?](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter#qa---which-taper-should-i-use)<br/>
 [Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
+[Vacancies](https://www.researchgate.net/job/987166_PhD_in_Generating_artificial_EEG_by_combining_AI_and_cognitive_models_10_FTE)
 
 ### Classic paper - Do's and don'ts in ERP research
 
-When conducting an EEG study, there is a daunting amount of decisions to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
+When conducting an EEG study, many decisions have to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
 <details><summary>keep reading...
 </summary>
 <p>
-Picton, T. W., Bentin, S., Berg, P., Donchin, E., Hillyard, S. A., Johnson, R., ... & Taylor, M. J. (2000). Guidelines for using human event-related potentials to study cognition: recording standards and publication criteria. Psychophysiology, 37(2), 127-152.<br/>
+[Picton, T. W., Bentin, S., Berg, P., Donchin, E., Hillyard, S. A., Johnson, R., ... & Taylor, M. J. (2000). Guidelines for using human event-related potentials to study cognition: recording standards and publication criteria. Psychophysiology, 37(2), 127-152.](https://onlinelibrary.wiley.com/doi/epdf/10.1111/1469-8986.3720127)<br/>
 
 There is one particular point I think is worth highlighting:<br/>
 
-“The Hypotheses of the Experiment(s) Should Be Stated Clearly 
+“The Hypotheses of the Experiment(s) Should Be Stated Clearly <br/>
 Specific hypotheses and predictions about the experimental results must be derived from the rationale. (…) Although true for all areas of research, loosely motivated “shots in the dark” are particularly dangerous in studies in which data are abundant. The overwhelming amount of ERP data along the time and scalp-distribution dimensions can easily lead to incorrect post hoc conclusions based on trial-and-error analyses of multiple time epochs and electrode sites. (…) Hypotheses should therefore describe particular ERP measurements (e.g., that the experimental manipulation will increase the latency of the P300 wave) rather than nonspecific ERP changes (e.g., that the experimental manipulation will change the ERP in some way).”
 </p>
 </details>
@@ -40,7 +41,6 @@ https://www.fieldtriptoolbox.org/example/effects_of_tapering/<br/>
 </p>
 </details>
 
-
 ### Upcoming Events
 
 **19-jan-23 Remi Gau** 
@@ -49,4 +49,8 @@ https://www.fieldtriptoolbox.org/example/effects_of_tapering/<br/>
 The brain imaging data structure (BIDS) is fast becoming the main standard to organize raw neuroimaging data. Having your data in BIDS offers many downstream advantages to users: use of standardized pipelines, facilitate data sharing and reuse… But getting your data to be BIDS compliant can also be a source of much frustration. Especially when it is the first time you are dealing with neuroimaging data. This talk aims to reduce that frustration by giving a quick overview of the data management principles that underpin BIDS and give pointers to help you get started.
 </p>
 </details>
+
+### Vacancies
+[PHD IN GENERATING ARTIFICIAL EEG BY COMBINING AI AND COGNITIVE MODELS (1.0 FTE) at University of Groningen in Groningen, NETHERLANDS](https://www.researchgate.net/job/987166_PhD_in_Generating_artificial_EEG_by_combining_AI_and_cognitive_models_10_FTE)
+
 
