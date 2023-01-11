@@ -26,7 +26,7 @@ Specific hypotheses and predictions about the experimental results must be deriv
 </p>
 </details>
 
-### Q&A - Which taper should I use?
+### Q&A - Should I use a multitaper?
 
 There are a number of different tapers available in toolboxes such as Fieldtrip, Eeglab, MNE etc. and while the default will probably work well enough in most cases, it can be worth giving some thought to choosing the right one.
 <details><summary>keep reading...
