@@ -11,7 +11,7 @@ This is where I share news about events happening in our community of EEG resear
 
 ### Classic paper - Do's and don'ts in ERP research
 
-When conducting an EEG study, many decisions have to be made. While there is usually no “one right way” to do things, this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
+When conducting an EEG study, many decisions have to be made. There is usually no “one right way” to do things, but this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
 <details><summary>keep reading...
 </summary>
 <p>
@@ -50,12 +50,21 @@ https://prerau.bwh.harvard.edu/publications/Physiology_Bethesda_2017_Prerau.pdf
 
 ### Upcoming Events
 
-**19-jan-23 Remi Gau** 
+**19-Jan-23 Remi Gau (UCL)** 
 >Brain imaging data structure (BIDS) for MRI and EEG data. <br/>
->15:00 (CCN talk: room 4.2, Dunant 2)  <details><summary>click here for the abstract</summary><p>
+>15:00 (CCN talk: FPPW Dunantlaan 2, Gent, room 4.2)  <details><summary>click here for the abstract</summary><p>
 The brain imaging data structure (BIDS) is fast becoming the main standard to organize raw neuroimaging data. Having your data in BIDS offers many downstream advantages to users: use of standardized pipelines, facilitate data sharing and reuse… But getting your data to be BIDS compliant can also be a source of much frustration. Especially when it is the first time you are dealing with neuroimaging data. This talk aims to reduce that frustration by giving a quick overview of the data management principles that underpin BIDS and give pointers to help you get started.
 </p>
 </details>
+
+**04-May-23 Raquel London (Ghent University)** 
+>How to increase the power of your EEG analyses. <br/>
+>12:00 (Lunch seminar - FPPW Dunantlaan 2, Gent, auditorium 3) <br/>
+
+**12-May-23 Anne Keitel (University of Dundee) & Christian Keitel (Stirling University)** <br/>
+>Frequency tagging and neural entrainment. <br/>
+>13:00 - 17:00 (EEG Seminar series, Dunant 2)  <br/>
+>https://github.com/eeg-ugent/seminars/wiki/EEG-Seminars
 
 ### Vacancies
 [PHD IN GENERATING ARTIFICIAL EEG BY COMBINING AI AND COGNITIVE MODELS (1.0 FTE) at University of Groningen in Groningen, NETHERLANDS](https://www.researchgate.net/job/987166_PhD_in_Generating_artificial_EEG_by_combining_AI_and_cognitive_models_10_FTE)
