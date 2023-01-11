@@ -23,8 +23,8 @@ Last December, Mengqiao Chai and I participated in the [PracticalMEEG2022](http:
 
 ### Classic paper - Do's and don'ts in ERP research
 
-When conducting an EEG study, many decisions have to be made. There is usually no “one right way” to do things, but this classic paper about the do’s and don’ts of ERP studies is a great place to start. 
-<details><summary>keep reading...
+When conducting an EEG study, many decisions have to be made. There is usually no “one right way” to do things, but this classic paper about the do’s and don’ts of ERP studies is a great place to start...
+<details><summary>keep reading
 </summary>
 <p>
 
@@ -41,8 +41,8 @@ When conducting an EEG study, many decisions have to be made. There is usually n
 
 ### Q&A - Should I use a multitaper?
 
-Most methods for time-frequency analysis use a single taper to avoid [spectral leakage](https://en.wikipedia.org/wiki/Spectral_leakage) caused by windowing. While this will probably work well enough in most cases, it can be worth to give tapering some thought.
-<details><summary>keep reading...
+Most methods for time-frequency analysis use a single taper to avoid [spectral leakage](https://en.wikipedia.org/wiki/Spectral_leakage) caused by windowing. While this will probably work well enough in most cases, it can be worth to give tapering some thought...
+<details><summary>keep reading
 </summary>
 <p>
 
