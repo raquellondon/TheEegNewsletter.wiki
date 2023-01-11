@@ -1,0 +1,1 @@
+![footer](https://github.com/raquellondon/TheEegNewsletter/blob/main/footer_image.jpeg)
