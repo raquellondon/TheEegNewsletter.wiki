@@ -33,13 +33,15 @@ There are a number of different tapers available in toolboxes such as Fieldtrip,
 </summary>
 <p>
 
-Some of the most common methods for time-frequency analysis use a single taper (e.g. Hanning, Gaussian etc.) to avoid edge artefacts and have good to excellent temporal precision. But, there is a trade-off at play. If the effect of interest is present, but short-lived and jittered across trials, this temporal precision might make this effect difficult to find since there might be very little overlap in time across trials. The risk of this happening is smaller for lower frequencies, since lower frequency dynamics play our over longer time-frames, while higher frequency events can appear and disappear much faster. So, especially when working with higher frequencies, people often choose to use the multitaper method. In the multitaper method, a sequence of orthogonal tapers is used that each enhance and attenuate different timepoints along the segment. An FFT is computed for the same segment using each of these tapers. Then, the frequency spectra produced by each taper are averaged together. While this method offers lower temporal precision, it increases the probability of finding effects that are short-lived and not precisely time-locked. 
+Some of the most common methods for time-frequency analysis use a single taper (e.g. Hanning, Gaussian etc.) to avoid [spectral leakage](https://en.wikipedia.org/wiki/Spectral_leakage) (edge artefacts) caused by windowing. These methods have good to excellent temporal precision, but there is a potential cost to this precision. If the effect of interest is short-lived and not exactly time-locked across trials, it might not show up if there is very little overlap in time across trials. The risk of this happening is smaller for lower frequency dynamics, since they tend to play our over longer time-frames, while higher frequency events can appear and disappear much faster. When working with higher frequencies, the multitaper method might be an option to consider. In the [multitaper](https://en.wikipedia.org/wiki/Multitaper) method a sequence of orthogonal tapers (Slepian sequence or discrete prolate spheroidal sequences (DPSS)) is used that each enhance and attenuate different timepoints along the data segment. An FFT is computed for the same segment using each of the tapers in the sequence. Then, the frequency spectra produced by these tapers are averaged together. Since the DPSS tapers are orthogonal (uncorrelated), they can be averaged together as if they were independent trials of the same condition. This method offers lower temporal precision, but increases the probability of finding effects that are short-lived and not precisely time-locked. 
 
-Sources: <br/>
+![Prerau MJ, Bianchi MT, Brown RE, Ellenbogen JM, Patrick PL. Sleep Neurophysiological Dynamics Through the Lens of Multitaper Spectral Analysis. Physiology (Bethesda). 2017 Jan;32(1):60-92. Review. PubMed PMID: 27927806.](https://camo.githubusercontent.com/67bfbd955460754cb2ac061a67231fcbd9ea590be49a7132d3145b2d1c221b07/68747470733a2f2f7072657261752e6277682e686172766172642e6564752f696d616765732f6d756c746974617065725f6469616772616d2e706e67)
+
+For more details: <br/>
 [Video on multitaper](https://www.youtube.com/watch?v=qIlVpZB4u8A&list=PLn0OLiymPak3jjr0hHI9OFXuQyPBQlFdk&index=4) by [Mike X. Cohen](https://mikexcohen.com/) <br/>
-
 https://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis/<br/>
 https://www.fieldtriptoolbox.org/example/effects_of_tapering/<br/>
+https://prerau.bwh.harvard.edu/publications/Physiology_Bethesda_2017_Prerau.pdf
 </p>
 </details>
 
