@@ -6,10 +6,10 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 
 ## In this edition:
 
-[Get your data into BIDS format](https://github.com/raquellondon/FoodForTheEEGNewsletter/blob/main/draft%23002.md#get-your-data-into-bids-format)<br/>
-[Highlighted paper - Some common fallacies in arguments from M/EEG data](https://github.com/raquellondon/FoodForTheEEGNewsletter/edit/main/draft%23002.md#highlighted-paper---some-common-fallacies-in-arguments-from-meeg-data)<br/>
-[Upcoming events](https://github.com/raquellondon/FoodForTheEEGNewsletter/edit/main/draft%23002.md#upcoming-events)<br/>
-[Vacancies]()<br/>
+[Get your data into BIDS format](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#get-your-data-into-bids-format)<br/>
+[Highlighted paper - Some common fallacies in arguments from M/EEG data](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#highlighted-paper---some-common-fallacies-in-arguments-from-meeg-data)<br/>
+[Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
+[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#vacancies)<br/>
 
 ### Get your data into BIDS format
 One of the questions every researcher faces sooner or later is how to organize their data. The Brain Imaging Dataformat Structure (BIDS) offers a solution that makes it easier to organize and share your neuro-imaging data. BIDS is growing fast and [Stefania Mattioni](https://twitter.com/StefaniaMatti10) decided to invite [Remi Gau](https://remi-gau.github.io/) to Ghent to help us get started. You can check out [the slides](https://docs.google.com/presentation/d/1112GFfZgLcbMD3hrEZmxbJ0KnnUbRtT2Q3vWXuRktnA/edit?usp=sharing) and [video recording](https://ugentbe-my.sharepoint.com/:v:/g/personal/vincent_hoofs_ugent_be/EdmA_YqCoBVHusd-uUY5pqEBHrymGtDwoQob-ke9bL8JVg?e=YbjVN5) of his talk.<br/>
@@ -21,6 +21,8 @@ One of the questions every researcher faces sooner or later is how to organize t
 <p>
 
 People that use BIDS typically tell me two things. First, they enthusiastically express how happy they are put their data in the BIDS format. And then they admit that it can be a chore to get started. Luckily, there is lots of information available, and plenty of people willing to help. I'll give you some useful links below to help you on your way. The original paper can be found [here](https://www.nature.com/articles/s41597-019-0104-8#:~:text=BIDS%20addresses%20findability%20and%20reusability,using%20existing%20standard%20data%20formats.).
+
+#### BIDS Resources <br/>
   
 A great place to start is the [BIDS Starter Kit](https://bids-standard.github.io/bids-starter-kit/).<br/>
 If you need more information on a specific topic check out the [playlists](https://www.youtube.com/@brainimagingdatastructure6721/playlists).<br/>
