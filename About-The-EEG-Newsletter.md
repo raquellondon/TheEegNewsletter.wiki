@@ -1,3 +1,3 @@
-This newsletter is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. The newsletter is released every two weeks on Tuesdays.
+This newsletter is where I share news about events happening in our community of EEG researchers, and other interesting EEG-related information. The newsletter is released every two weeks on Wednesdays.
 
 [001 - The EEG Newsletter - 10-jan-23](https://github.com/raquellondon/TheEegNewsletter/wiki/001%23-The-EEG-Newsletter)
