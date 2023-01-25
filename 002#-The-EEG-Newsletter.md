@@ -6,10 +6,10 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 
 ## In this edition:
 
-[Get your data into BIDS format](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#get-your-data-into-bids-format)<br/>
-[Highlighted paper - Some common fallacies in arguments from M/EEG data](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#highlighted-paper---some-common-fallacies-in-arguments-from-meeg-data)<br/>
-[Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#upcoming-events)<br/>
-[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/_edit#vacancies)<br/>
+[Get your data into BIDS format](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter#get-your-data-into-bids-format)<br/>
+[Highlighted paper - Some common fallacies in arguments from M/EEG data](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/#highlighted-paper---some-common-fallacies-in-arguments-from-meeg-data)<br/>
+[Upcoming events](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/#upcoming-events)<br/>
+[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/002%23-The-EEG-Newsletter/#vacancies)<br/>
 
 ### Get your data into BIDS format
 One of the questions every researcher faces sooner or later is how to organize their data. The Brain Imaging Dataformat Structure (BIDS) offers a solution that makes it easier to organize and share your neuro-imaging data. BIDS is growing fast and [Stefania Mattioni](https://twitter.com/StefaniaMatti10) decided to invite [Remi Gau](https://remi-gau.github.io/) to Ghent to help us get started. You can check out [the slides](https://docs.google.com/presentation/d/1112GFfZgLcbMD3hrEZmxbJ0KnnUbRtT2Q3vWXuRktnA/edit?usp=sharing) and [video recording](https://ugentbe-my.sharepoint.com/:v:/g/personal/vincent_hoofs_ugent_be/EdmA_YqCoBVHusd-uUY5pqEBHrymGtDwoQob-ke9bL8JVg?e=YbjVN5) of his talk.<br/>
