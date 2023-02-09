@@ -7,7 +7,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 ## In this edition:
 
 [New EEGManyLabs replication study](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter#new-eegmanylabs-replication-study)<br/>
-[How to power your EEG study](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter#how-to-power-your-eeg-study)<br/>
+[How to power your EEG study](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment)<br/>
 [Events](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter/#events)<br/>
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter/#vacancies)<br/>
 
@@ -23,7 +23,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 
 *Summary of planned replications, with number of citations as of 01 October 2020 (from Pavlov et al.,(2021).*
 
-### How to power your EEG study
+### How to power your EEG experiment
 Underpowered studies have a lower probability of detecting a real effect. And, since significant effects are more likely to be published, the effects that <em>are</em> reported are more likely to be false. Increasing your sample size is one way to increase power, but you can also increase the number of trials for each participant. This is especially worthwile if you have considerable measurement error, as we do in EEG research. [Baker et al. (2021)](https://pubmed.ncbi.nlm.nih.gov/32673043/) designed a nifty [online tool](https://shiny.york.ac.uk/powercontours/) to optimize sample size and number of trials.
 
 [Baker, D. H., Vilidaite, G., Lygo, F. A., Smith, A. K., Flack, T. R., Gouws, A. D., & Andrews, T. J. (2021). Power contours: Optimising sample size and precision in experimental psychology and human neuroscience. Psychological methods, 26(3), 295.](https://pubmed.ncbi.nlm.nih.gov/32673043/)
