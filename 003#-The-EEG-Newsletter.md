@@ -7,7 +7,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 ## In this edition:
 
 [New EEGManyLabs replication study](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter#new-eegmanylabs-replication-study)<br/>
-[How to power your EEG study](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment)<br/>
+[How to power your EEG experiment](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment)<br/>
 [Events](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter/#events)<br/>
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/003%23-The-EEG-Newsletter/#vacancies)<br/>
 
