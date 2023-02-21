@@ -38,7 +38,7 @@ The figure below (figure 1 from Baker et al., 2021) illustrates how improving me
 
 The best combination of sample size and trials per participant depends on both the between- and within-participant variability. Basically, the larger the between subject variability, the more power will benefit from increased sample size, and the more within participant variability, the more it will benefit from increasing the number of trials per participant. 
 
-To use the [online tool](https://shiny.york.ac.uk/powercontours/), you need to input your estimates of the between- and within-participant standard deviation. Depending on your experiment, this might be a challenging excercise, just like estimating effect size. This obviously opens a whole new can of worms, which I will dive into in the next newsletter. If you absolutely CANNOT WAIT another two weeks, here is one must-read pre-print for you: [Lakens, D. (2022). Sample size justification. Collabra: Psychology, 8(1), 33267](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification).
+To use the [online tool](https://shiny.york.ac.uk/powercontours/), you need to input your estimates of the between- and within-participant standard deviation and mean difference. Depending on your experiment, this might be a challenging exercise, just like estimating effect size. This obviously opens a whole new can of worms, which I will dive into in the next newsletter. If you absolutely CANNOT WAIT another two weeks, here is one must-read pre-print for you: [Lakens, D. (2022). Sample size justification. Collabra: Psychology, 8(1), 33267](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification).
 
 ### Events
 
