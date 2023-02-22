@@ -5,10 +5,10 @@ This is where I share news about events happening in our community of EEG resear
 To subscribe, just send me an email or use [this link](https://99c2571c.sibforms.com/serve/MUIEAFx7I5R-eUefBqBz17cQOoGS2nExhijRZN5a0EsD03i5HMV2M-sTuLB7Ocxkez2fHcPKqN8x1GEFC73IqazQlWGn8PMV4YrOjVvOY0R8pU7vsa45bHd5o06MtA6k0hHeGlSOnFzM7q6E7OP9P93vDO79mS-rLTK9JooJmcOrVj83nRC61I3iNTvn21maoVf1whY8KZWCiTzq).
 
 ## In this edition:
-[What is your experience with visualizing ERP's?](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#what-is-your-experience-with-visualizing-erps)
-[How to power your EEG experiment - part 2](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment---part-2)
-[Events](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#events)
-[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#vacancies)
+[What is your experience with visualizing ERP's?](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#what-is-your-experience-with-visualizing-erps)</br>
+[How to power your EEG experiment - part 2](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment---part-2)</br>
+[Events](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#events)</br>
+[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#vacancies)</br>
 
 ### What is your experience with visualizing ERP's?
 [Benedikt Ehinger](https://twitter.com/BenediktEhinger), [Vladimir Mikheev](https://twitter.com/veehimrimidal) and [René Skukies](https://twitter.com/theNeuroCookies) really want to hear from you, beginners and experts alike. They are planning to describe and improve current visualisation techniques. Lets all fill out their [survey](http://eeg-survey.s-ccs.de) and see what exciting stuff they come up with! Also, you can win one of three Muse S2 Gen EEG headsets.</br>
