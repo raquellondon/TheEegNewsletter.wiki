@@ -5,17 +5,16 @@ This is where I share news about events happening in our community of EEG resear
 To subscribe, just send me an email or use [this link](https://99c2571c.sibforms.com/serve/MUIEAFx7I5R-eUefBqBz17cQOoGS2nExhijRZN5a0EsD03i5HMV2M-sTuLB7Ocxkez2fHcPKqN8x1GEFC73IqazQlWGn8PMV4YrOjVvOY0R8pU7vsa45bHd5o06MtA6k0hHeGlSOnFzM7q6E7OP9P93vDO79mS-rLTK9JooJmcOrVj83nRC61I3iNTvn21maoVf1whY8KZWCiTzq).
 
 ## In this edition:
-[What is your experience with visualizing ERP's?](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#what-is-your-experience-with-visualizing-erps)</br>
-[How to power your EEG experiment - part 2](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment---part-2)</br>
-[Events](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#events)</br>
-[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#vacancies)</br>
+[What is your experience with visualizing ERP's?](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#what-is-your-experience-with-visualizing-erps)<br/>
+[How to power your EEG experiment - part 2](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#how-to-power-your-eeg-experiment---part-2)<br/>
+[Events](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#events)<br/>
+[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#vacancies)<br/>
 
 ### What is your experience with visualizing ERP's?
-[Benedikt Ehinger](https://twitter.com/BenediktEhinger), [Vladimir Mikheev](https://twitter.com/veehimrimidal) and [René Skukies](https://twitter.com/theNeuroCookies) really want to hear from you, beginners and experts alike. They are planning to describe and improve current visualisation techniques. Lets all fill out their [survey](http://eeg-survey.s-ccs.de) and see what exciting stuff they come up with! Also, you can win one of three Muse S2 Gen EEG headsets.</br>
-</br>
+[Benedikt Ehinger](https://twitter.com/BenediktEhinger), [Vladimir Mikheev](https://twitter.com/veehimrimidal) and [René Skukies](https://twitter.com/theNeuroCookies) really want to hear from you, beginners and experts alike. They are planning to describe and improve current visualisation techniques. Lets all fill out their [survey](http://eeg-survey.s-ccs.de) and see what exciting stuff they come up with! Also, you can win one of three Muse S2 Gen EEG headsets.<br/>
 
 [GO TO QUESTIONNAIRE](http://eeg-survey.s-ccs.de)
-
+<br/>
 ![](https://github.com/raquellondon/FoodForTheEEGNewsletter/blob/main/ERP.png)
 
 ### How to power your EEG experiment - part 2
@@ -33,7 +32,7 @@ In words; Cohen's d<sub>z</sub> equals the difference between conditions divided
 
 Determining sample size and/or number of observations per participant based on an a-priori power analysis hinges on assuming a certain effect size. [Lakens (2022)](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification) illustrates the situation very clearly in his figure 2:
 ![](https://github.com/raquellondon/FoodForTheEEGNewsletter/blob/main/Lakens_fig2_resized.png)
-*Figure 2. Null (d = 0, grey dashed line) and alternative (d = 0.5, solid black line) hypothesis, with = 0.05 and n = 80 per group.* </br>
+*Figure 2. Null (d = 0, grey dashed line) and alternative (d = 0.5, solid black line) hypothesis, with = 0.05 and n = 80 per group.* 
 
 From [Lakens (2022)](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification): "The left distribution (dashed line) is centered at 0. This is a model for the null hypothesis. If the null hypothesis is true a statistically significant result will be observed if the effect size is extreme enough \[...], but any significant result would be a Type I error (the dark grey areas under the curve).\[...] The right distribution (solid line) is centered on an effect of d = 0.5. This is the specified model for the alternative hypothesis \[...]. Even though there is a true effect, studies will not always find a statistically significant result. This happens when, due to random variation, the observed effect size is too close to 0 to be statistically significant. Such results are false negatives (the light grey area under the curve on the right). To increase power, we can collect a larger sample size \[*or increase the number of observations per participant*]. As the sample size \[*or measurement precision*] increases, the distributions become more narrow, reducing the probability of a Type II error."
 
