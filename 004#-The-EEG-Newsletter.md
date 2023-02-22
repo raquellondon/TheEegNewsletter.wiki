@@ -11,9 +11,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 </br>
 
 [GO TO QUESTIONNAIRE](http://eeg-survey.s-ccs.de)
-</br>
-</br>
-</br>
+
 ![](https://github.com/raquellondon/FoodForTheEEGNewsletter/blob/main/ERP.png)
 
 ### How to power your EEG experiment - part 2
