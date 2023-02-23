@@ -76,7 +76,7 @@ https://www.fieldtriptoolbox.org/workshop/toolkit2023/<br/>
 
 **June 27-30 [International Multisensory Research Forum](https://imrf2023.sciencesconf.org/)** <br/>
 Symposium submissions close March 1st <br/>
-Abstract submission close March 22nd <br/>
+Abstract submissions close March 22nd <br/>
 
 **June 2023 Body-Brain Waves**<br/>
 Cognitive Neuroscience conference in Salerno, Italy<br/>
