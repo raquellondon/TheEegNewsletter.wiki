@@ -30,7 +30,7 @@ In words; Cohen's d<sub>z</sub> equals the difference between conditions divided
 
 #### Why do we need to plan for a certain effect size?
 
-Determining sample size and/or number of observations per participant based on an a-priori power analysis hinges on assuming a certain effect size. [Lakens, D. (2022). Sample size justification. Collabra: Psychology, 8(1), 33267.](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification) illustrates the situation very clearly in his figure 2:
+Determining sample size and/or number of observations per participant based on an a-priori power analysis hinges on assuming a certain effect size. [Lakens (2022)](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification) illustrates the situation very clearly in his figure 2:
 ![](https://github.com/raquellondon/FoodForTheEEGNewsletter/blob/main/Lakens_fig2_resized.png)
 *Figure 2. Null (d = 0, grey dashed line) and alternative (d = 0.5, solid black line) hypothesis, with = 0.05 and n = 80 per group.* 
 
@@ -40,9 +40,9 @@ How, then, should we choose the effect size to plan for?
 
 #### How to decide on which effect size to plan for
 
-[Lakens](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification) discusses multiple strategies to help decide which effect size to plan for. 
+[Lakens (2022)](https://online.ucpress.edu/collabra/article/8/1/33267/120491/Sample-Size-Justification) discusses multiple strategies to help decide which effect size to plan for. 
 
-When conducting an a-priori power analysis, one common strategy is to think about the *expected* effect size. This can be done by referring to previous studies or meta-analyses, or by using a theoretical model. This strategy is common and Lakens offers a few important caveats:
+When conducting an a-priori power analysis, one common strategy is to think about the *expected* effect size. This can be done by referring to previous studies or meta-analyses, or by using a theoretical model. Lakens offers a few important caveats:
 1. Estimates based on published effect sizes might be inflated due to publication bias.
 2. Pilot studies are not a good place to source effect size expectations, since small samples are not reliable.
 
