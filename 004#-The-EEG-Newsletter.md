@@ -46,7 +46,7 @@ When conducting an a-priori power analysis, one common strategy is to think abou
 1. Estimates based on published effect sizes might be inflated due to publication bias.
 2. Pilot studies are not a good place to source effect size expectations, since small samples are not reliable.
 
-In the next newsletter, I'll make a compilation of usefull literature for sourcing expected effect sizes for common EEG phenomena. Lakens' preferred strategy, however, is most clearly stated here:
+In the next newsletter, I'll make a compilation of literature for sourcing expected effect sizes for common EEG phenomena. Lakens' preferred strategy, however, is most clearly stated here:
 
 [![image](https://github.com/raquellondon/FoodForTheEEGNewsletter/blob/main/220753877-e3366d3e-16f9-4f72-8017-3dad4e9d5f2e.png)](https://mastodon.social/@lakens/109827366510363616)
 
