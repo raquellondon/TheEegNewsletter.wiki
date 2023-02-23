@@ -91,10 +91,10 @@ This multi-hub meeting is all about cutting edge (M)EEG methods. Hubs (gardens) 
 
 #### Post-Doc
 [Durham University, UK - Cognitive and neural underpinnings of familiar face recognition](https://www.jobs.ac.uk/job/CWY973/postdoctoral-research-associate)<br/>
-[Birckbeck, University of London, UK - Sensory sampling, oscillations, psychophysics, computational modelling](https://www.jobs.ac.uk/job/CWY349/postdoctoral-researcher)</br>
-[King's college London, UK - Neural and computational processes of pathological worry](https://jobs.kcl.ac.uk/gb/en/job/060948/Postdoctoral-Research-Associate)</br>
-[University of Tübingen, DE - Neural and computational bases of decision making and mental illnesses](https://devcompsy.org/join-the-lab/)</br>
-[Centre de Recherche de Cerveau et Cognition, Toulouse, FR - The role of travelling waves in cognition](https://artipago.github.io/open%20positions/)</br>
-[Institute of Neuroscience, UC Louvain, BE - Brain stimulation to modulate pain perception in humans](https://uclouvain.be/fr/instituts-recherche/ions/jobs.html)</br>
+[Birckbeck, University of London, UK - Sensory sampling, oscillations, psychophysics, computational modelling](https://www.jobs.ac.uk/job/CWY349/postdoctoral-researcher)<br/>
+[King's college London, UK - Neural and computational processes of pathological worry](https://jobs.kcl.ac.uk/gb/en/job/060948/Postdoctoral-Research-Associate)<br/>
+[University of Tübingen, DE - Neural and computational bases of decision making and mental illnesses](https://devcompsy.org/join-the-lab/)<br/>
+[Centre de Recherche de Cerveau et Cognition, Toulouse, FR - The role of travelling waves in cognition](https://artipago.github.io/open%20positions/)<br/>
+[Institute of Neuroscience, UC Louvain, BE - Brain stimulation to modulate pain perception in humans](https://uclouvain.be/fr/instituts-recherche/ions/jobs.html)<br/>
 [Johannes Gutenberg Universität, Mainz, DE - Development of novel real time, closed loop EEG triggered brain stimulation protocols](https://www.dropbox.com/s/pe7lag464mc6qy7/PostDoc_Position_CLOSED-LOOP.pdf?dl=0)<br/>
 [Indian Institute of Technology, Jodhpur, IN - tACS modulation of multisensory integration using AV stimuli and source EEG brain connectivity and dynamics](https://twitter.com/dynamicdip/status/1627548042416234496)<br/>
