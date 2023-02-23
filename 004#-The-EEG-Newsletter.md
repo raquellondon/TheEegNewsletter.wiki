@@ -11,7 +11,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/004%23-The-EEG-Newsletter#vacancies)<br/>
 
 ### What is your experience with visualizing ERP's?
-[Benedikt Ehinger](https://twitter.com/BenediktEhinger), [Vladimir Mikheev](https://twitter.com/veehimrimidal) and [René Skukies](https://twitter.com/theNeuroCookies) really want to hear from you, beginners and experts alike. They are planning to describe and improve current visualisation techniques. Lets all fill out their [survey](http://eeg-survey.s-ccs.de) and see what exciting stuff they come up with! Also, you can win one of three Muse S2 Gen EEG headsets.<br/>
+[Benedikt Ehinger](https://twitter.com/BenediktEhinger), [Vladimir Mikheev](https://twitter.com/veehimrimidal) and [René Skukies](https://twitter.com/theNeuroCookies) really want to hear from you, beginners and experts alike. They are planning to describe and improve current visualisation techniques. Let's all fill out their [survey](http://eeg-survey.s-ccs.de) and see what exciting stuff they come up with! Also, you can win one of three Muse S2 Gen EEG headsets.<br/>
 
 [GO TO QUESTIONNAIRE](http://eeg-survey.s-ccs.de)
 <br/>
