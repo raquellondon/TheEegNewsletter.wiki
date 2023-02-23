@@ -74,11 +74,16 @@ https://github.com/eeg-ugent/seminars/wiki/EEG-Seminars
 Advanced MEG/EEG toolkit at the Donders<br/>
 https://www.fieldtriptoolbox.org/workshop/toolkit2023/<br/>
 
-**June 2023 Body-Brain Waves**</br>
-Cognitive Neuroscience conference in Salerno, Italy</br>
+**June 27-30 [International Multisensory Research Forum](https://imrf2023.sciencesconf.org/)** <br/>
+Symposium submissions close March 1st <br/>
+Abstract submission close March 22nd <br/>
+
+**June 2023 Body-Brain Waves**<br/>
+Cognitive Neuroscience conference in Salerno, Italy<br/>
 
 **16-19 October 2023 [Cutting Gardens 2023](https://cuttinggardens2023.org/) (M)EEG methods conference** <br/>
 This multi-hub meeting is all about cutting edge (M)EEG methods. Hubs (gardens) are sprouting in Ghent (BE), Berlin (DE), Donostia (San Sebastián, ES), Belgrade (CS), Nijmegen (NL), Bornemouth (UK), Lyon (FR), Paraná (AR), Santiago (CL), San Diego (US), Montréal (CA), La Habana (CU), Dundee (SC), Caen (FR), Genova (IT), Roma (IT), Regensburg (DE), Groningen (NL), Chengdu (CN).
+
 
 ### Vacancies
 
