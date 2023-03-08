@@ -89,7 +89,7 @@ This multi-hub meeting is all about cutting edge (M)EEG methods. Hubs (gardens) 
 
 #### PhD
 [Université Libre de Bruxelles, BE - Call for the international PhD program](https://uni.ulb.ac.be/phd-program/)<br/>
-[Birckbeck, University of London, UK - Sensory sampling, oscillations, psychophysics, computational modelling](https://www.findaphd.com/phds/project/oscillatory-rhythms-of-sensory-sampling-fully-funded-phd/?d5780p154698)</br>
+[Birckbeck, University of London, UK - Sensory sampling, oscillations, psychophysics, computational modelling](https://www.findaphd.com/phds/project/oscillatory-rhythms-of-sensory-sampling-fully-funded-phd/?d5780p154698)<br/>
 [Université Paris Sciences et Lettres, FR - Decoding communication from brain recordings: building the next generation of brain computer interfaces](https://euraxess.ec.europa.eu/jobs/66405)<br/>
 [Université Paris Sciences et Lettres, FR - Linking Linguistics and Brain Dynamics with Deep Language Models](https://euraxess.ec.europa.eu/jobs/67064)<br/>
 [Universität Bielefeld, DE - The mechanisms underlying hearing and multisensory perception](https://uni-bielefeld.hr4you.org/job/view/2142/research-position-phd-candidate?page_lang=en)<br/>
