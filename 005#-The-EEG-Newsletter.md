@@ -11,7 +11,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 
 ### Toolboxes
 
-It seems like there is at least one new EEG toolbox coming out every day, so [Mehdi Senoussi](@cog_senoussi) and I decided to put together a [list of EEG toolboxes](https://github.com/eeg-ugent/specialized-toolboxes). Please send me a message (raquel dot london at ugent dot be) or a DM [@raquel_e_london](https://twitter.com/raquel_e_london) to add one to the list! Let's see if we can keep on top of this lavish buffet of methodological specialties together.
+It seems like there is at least one new EEG toolbox coming out every day, so [Mehdi Senoussi](https://twitter.com/cog_senoussi) and I decided to put together a [list of EEG toolboxes](https://github.com/eeg-ugent/specialized-toolboxes). Please send me a message (raquel dot london at ugent dot be) or a DM [@raquel_e_london](https://twitter.com/raquel_e_london) to add one to the list! Let's see if we can keep on top of this lavish buffet of methodological specialties together.
 
 ### Events
 
