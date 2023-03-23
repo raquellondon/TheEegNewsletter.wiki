@@ -7,7 +7,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 ## In this edition:
 [Everything, Everywhere, All at Once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#everything-everywhere-all-at-once-pre-registering-an-eeg-study)<br/>
 [Events](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#events)<br/>
-[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#vacancies)<br/>
+[Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#vacancies)<br/>
 
 ### Everything, everywhere, All at Once (pre-registering an EEG study)
 
@@ -80,7 +80,7 @@ Cognitive Neuroscience conference in Salerno, Italy<br/>
 **16-19 October 2023 [Cutting Gardens 2023](https://cuttinggardens2023.org/) (M)EEG methods conference** <br/>
 This multi-hub meeting is all about cutting edge (M)EEG methods. Hubs (gardens) are sprouting in Ghent (BE), Berlin (DE), Donostia (San Sebastián, ES), Belgrade (CS), Nijmegen (NL), Bornemouth (UK), Lyon (FR), Paraná (AR), Santiago (CL), San Diego (US), Montréal (CA), La Habana (CU), Dundee (SC), Caen (FR), Genova (IT), Roma (IT), Regensburg (DE), Groningen (NL), Chengdu (CN).
 
-### EEG Vacancies
+### Vacancies
 
 - [Florida State University, US - Neural oscillations in cognitive control and mood disorders- Post-Doc, PhD, lab manager and RA's.](https://www.theriddlelab.org/contact)
 
