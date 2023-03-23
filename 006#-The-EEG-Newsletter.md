@@ -17,7 +17,7 @@ In ["The garden of forking paths"](https://en.wikipedia.org/wiki/The_Garden_of_F
 
 The story continues: *"...each time a man is confronted with several alternatives, he chooses one and eliminates the others; in the fiction of Ts’ui Pên, he chooses—simultaneously—all of them. He creates, in this way, diverse futures, diverse times which themselves also proliferate and fork."*
 
-The enormous amount of EEG analysis methods we can choose from, each in turn confronting us with myriad parameter choices, presents us with our own garden of forking paths, an explosion of "researcher degrees-of-freedom" ([Simmons et al. 2011](https://journals.sagepub.com/doi/10.1177/0956797611417632), [Šoškić et al., 2022](https://www.sciencedirect.com/science/article/pii/S0167876022000356)). 
+The enormous amount of available EEG analysis methods, each in turn confronting us with myriad parameter choices, presents us with our own garden of forking paths, an explosion of "researcher degrees-of-freedom" ([Simmons et al. 2011](https://journals.sagepub.com/doi/10.1177/0956797611417632), [Šoškić et al., 2022](https://www.sciencedirect.com/science/article/pii/S0167876022000356)). 
 
 [Gelman & Loken (2013)](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) write: "Researcher degrees of freedom can lead to a multiple comparisons problem, even in settings where researchers perform only a single analysis on their data. The problem is there can be a large number of potential comparisons when the details of data analysis are highly contingent on data."</br> </br>
 
