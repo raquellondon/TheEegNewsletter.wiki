@@ -5,12 +5,12 @@ This is where I share news about events happening in our community of EEG resear
 To subscribe, just send me an email or use [this link](https://99c2571c.sibforms.com/serve/MUIEAFx7I5R-eUefBqBz17cQOoGS2nExhijRZN5a0EsD03i5HMV2M-sTuLB7Ocxkez2fHcPKqN8x1GEFC73IqazQlWGn8PMV4YrOjVvOY0R8pU7vsa45bHd5o06MtA6k0hHeGlSOnFzM7q6E7OP9P93vDO79mS-rLTK9JooJmcOrVj83nRC61I3iNTvn21maoVf1whY8KZWCiTzq).
 
 ## In this edition:
-[Everything, everywhere, all at once (pre-registering your EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#toolboxes)<br/>
+[Everything, everywhere, all at once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#toolboxes)<br/>
 [Events](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#events)<br/>
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#vacancies)<br/>
 
 
-### Everything, everywhere, all at once (pre-registering your EEG study)
+### Everything, everywhere, all at once (pre-registering an EEG study)
 
 In [The garden of forking paths](https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths) [Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_Borges) creates a fictional author, Ts'ui Pên, who writes: </br>
 
@@ -51,6 +51,36 @@ Pre-registering EEG studies (and reporting them in general) can be daunting due 
 - Šoškić, A., Styles, S. J., Kappenman, E. S., & Kovic, V. (2022). [Garden of forking paths in ERP research–effects of varying pre-processing and analysis steps in an N400 experiment.](https://www.sciencedirect.com/science/article/pii/S0167876022000356)
 - Styles, S. J., Ković, V., Ke, H., & Šoškić, A. (2021). [Towards ARTEM-IS: Design guidelines for evidence-based EEG methodology reporting tools.](https://www.sciencedirect.com/science/article/pii/S1053811921009939) NeuroImage, 245, 118721.<br/>
 
+
+### Events
+
+**April 17-26 2023**<br/>
+[BCI & Neurotechnology Spring School 2023](https://www.gtec.at/spring-school-2023/)<br/>
+Online, free conference (GMT Vienna)<br/>
+
+**04-May-23 Raquel London (Ghent University)** <br/>
+How to increase the power of your EEG analyses. <br/>
+12:00 (Lunch seminar - FPPW Dunantlaan 2, Gent, auditorium 3) <br/>
+
+**12-May-23 Anne Keitel (University of Dundee) & Christian Keitel (University of Stirling)** <br/>
+Frequency tagging and neural entrainment. <br/>
+13:00 - 17:00 (EEG Seminar series, FPPW Dunantlaan 2, Gent)  <br/>
+https://github.com/eeg-ugent/seminars/wiki/EEG-Seminars
+
+**22-26 May 2023**<br/>
+Advanced MEG/EEG toolkit at the Donders<br/>
+https://www.fieldtriptoolbox.org/workshop/toolkit2023/<br/>
+
+**June 27-30 [International Multisensory Research Forum](https://imrf2023.sciencesconf.org/)** <br/>
+Symposium submissions close March 1st <br/>
+Abstract submissions close March 22nd <br/>
+
+**June 2023 Body-Brain Waves**<br/>
+Cognitive Neuroscience conference in Salerno, Italy<br/>
+
+**16-19 October 2023 [Cutting Gardens 2023](https://cuttinggardens2023.org/) (M)EEG methods conference** <br/>
+This multi-hub meeting is all about cutting edge (M)EEG methods. Hubs (gardens) are sprouting in Ghent (BE), Berlin (DE), Donostia (San Sebastián, ES), Belgrade (CS), Nijmegen (NL), Bornemouth (UK), Lyon (FR), Paraná (AR), Santiago (CL), San Diego (US), Montréal (CA), La Habana (CU), Dundee (SC), Caen (FR), Genova (IT), Roma (IT), Regensburg (DE), Groningen (NL), Chengdu (CN).
+
 ### EEG Vacancies
 
 - [Florida State University, US - Neural oscillations in cognitive control and mood disorders- Post-Doc, PhD, lab manager and RA's.](https://www.theriddlelab.org/contact)
@@ -86,33 +116,3 @@ Pre-registering EEG studies (and reporting them in general) can be daunting due 
 - [Assistant Prof - Leiden University, NL - Assistant Professor in Cognitive Science and Artificial Intelligence.](https://www.universiteitleiden.nl/vacatures/2023/q1/13483-assistant-professor-in-cognitive-science-and-artificial-intelligence)<br/>
 - [Mayo Clinic, Arizona, US - Lead Neural Engineer.](https://twitter.com/Dr_JP_Parker/status/1631081661520592896)<br/>
 - [RA - UCLA, US - Deep brain activity in spatial navigation, memory, and/or PTSD.](https://twitter.com/SuthanaLab/status/1630956221116321793)
-
-
-### Events
-
-**April 17-26 2023**<br/>
-[BCI & Neurotechnology Spring School 2023](https://www.gtec.at/spring-school-2023/)<br/>
-Online, free conference (GMT Vienna)<br/>
-
-**04-May-23 Raquel London (Ghent University)** <br/>
-How to increase the power of your EEG analyses. <br/>
-12:00 (Lunch seminar - FPPW Dunantlaan 2, Gent, auditorium 3) <br/>
-
-**12-May-23 Anne Keitel (University of Dundee) & Christian Keitel (University of Stirling)** <br/>
-Frequency tagging and neural entrainment. <br/>
-13:00 - 17:00 (EEG Seminar series, FPPW Dunantlaan 2, Gent)  <br/>
-https://github.com/eeg-ugent/seminars/wiki/EEG-Seminars
-
-**22-26 May 2023**<br/>
-Advanced MEG/EEG toolkit at the Donders<br/>
-https://www.fieldtriptoolbox.org/workshop/toolkit2023/<br/>
-
-**June 27-30 [International Multisensory Research Forum](https://imrf2023.sciencesconf.org/)** <br/>
-Symposium submissions close March 1st <br/>
-Abstract submissions close March 22nd <br/>
-
-**June 2023 Body-Brain Waves**<br/>
-Cognitive Neuroscience conference in Salerno, Italy<br/>
-
-**16-19 October 2023 [Cutting Gardens 2023](https://cuttinggardens2023.org/) (M)EEG methods conference** <br/>
-This multi-hub meeting is all about cutting edge (M)EEG methods. Hubs (gardens) are sprouting in Ghent (BE), Berlin (DE), Donostia (San Sebastián, ES), Belgrade (CS), Nijmegen (NL), Bornemouth (UK), Lyon (FR), Paraná (AR), Santiago (CL), San Diego (US), Montréal (CA), La Habana (CU), Dundee (SC), Caen (FR), Genova (IT), Roma (IT), Regensburg (DE), Groningen (NL), Chengdu (CN).
