@@ -6,7 +6,7 @@ To subscribe, just send me an email or use [this link](https://99c2571c.sibforms
 
 ## In this edition:
 [Everything, Everywhere, All at Once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#everything-everywhere-all-at-once-pre-registering-an-eeg-study)<br/>
-[Events](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#events)<br/>
+[Events](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#events)<br/>
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#vacancies)<br/>
 
 ### Everything, everywhere, All at Once (pre-registering an EEG study)
