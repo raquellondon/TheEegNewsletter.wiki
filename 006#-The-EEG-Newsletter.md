@@ -5,20 +5,19 @@ This is where I share news about events happening in our community of EEG resear
 To subscribe, just send me an email or use [this link](https://99c2571c.sibforms.com/serve/MUIEAFx7I5R-eUefBqBz17cQOoGS2nExhijRZN5a0EsD03i5HMV2M-sTuLB7Ocxkez2fHcPKqN8x1GEFC73IqazQlWGn8PMV4YrOjVvOY0R8pU7vsa45bHd5o06MtA6k0hHeGlSOnFzM7q6E7OP9P93vDO79mS-rLTK9JooJmcOrVj83nRC61I3iNTvn21maoVf1whY8KZWCiTzq).
 
 ## In this edition:
-[Everything, everywhere, all at once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#toolboxes)<br/>
+[Everything, Everywhere, All at Once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#toolboxes)<br/>
 [Events](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#events)<br/>
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#vacancies)<br/>
 
+### Everything, everywhere, All at Once (pre-registering an EEG study)
 
-### Everything, everywhere, all at once (pre-registering an EEG study)
-
-In [The garden of forking paths](https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths) [Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_Borges) creates a fictional author, Ts'ui Pên, who writes: </br>
+In ["The garden of forking paths"](https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths) [Jorge Luis Borges](https://en.wikipedia.org/wiki/Jorge_Luis_Borges) creates a fictional author, Ts'ui Pên, who writes: </br>
 
 *“I leave to the various futures (not to all) my garden of forking paths.”* </br>
 
 The story continues: *"...each time a man is confronted with several alternatives, he chooses one and eliminates the others; in the fiction of Ts’ui Pên, he chooses—simultaneously—all of them. He creates, in this way, diverse futures, diverse times which themselves also proliferate and fork."*
 
-The enormous amount of EEG analysis methods we can choose from, each in turn presenting us with myriad parameter choices, presents us with our own garden of forking paths, an explosion of "researcher degrees-of-freedom" ([Simmons et al. 2011](https://journals.sagepub.com/doi/10.1177/0956797611417632), [Šoškić et al., 2022](https://www.sciencedirect.com/science/article/pii/S0167876022000356)). 
+The enormous amount of EEG analysis methods we can choose from, each in turn confronting us with myriad parameter choices, presents us with our own garden of forking paths, an explosion of "researcher degrees-of-freedom" ([Simmons et al. 2011](https://journals.sagepub.com/doi/10.1177/0956797611417632), [Šoškić et al., 2022](https://www.sciencedirect.com/science/article/pii/S0167876022000356)). 
 
 [Gelman & Loken (2013)](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) write: "Researcher degrees of freedom can lead to a multiple comparisons problem, even in settings where researchers perform only a single analysis on their data. The problem is there can be a large number of potential comparisons when the details of data analysis are highly contingent on data."</br> </br>
 
@@ -26,7 +25,7 @@ The enormous amount of EEG analysis methods we can choose from, each in turn pre
 
 *Image by [René Walter](https://substack.com/profile/211964-rene-walter) from the collection [Fractal Gardens](https://goodinternet.substack.com/p/fractal-gardens)*
 
-The number of [EEG analysis tools](https://github.com/eeg-ugent/specialized-toolboxes) is steadily growing and our labyrinthian garden is expanding exponentially. A way to reduce the researcher degrees-of-freedom is to lock in an analysis path *before* collecting the data by pre-registering our study (e.g. [Paul et al., 2021](https://www.sciencedirect.com/science/article/pii/S016787602100074X#bfn0010), [Niso et al., 2022](https://www.sciencedirect.com/science/article/pii/S1053811922001859?via%3Dihub)). 
+As the number of [EEG analysis tools](https://github.com/eeg-ugent/specialized-toolboxes) grows, our labyrinthian garden is in a state of perpetual expansion. A way to reduce the researcher degrees-of-freedom is to lock in an analysis path *before* collecting the data by pre-registering our study (e.g. [Paul et al., 2021](https://www.sciencedirect.com/science/article/pii/S016787602100074X#bfn0010), [Niso et al., 2022](https://www.sciencedirect.com/science/article/pii/S1053811922001859?via%3Dihub)). 
 
 Pre-registering EEG studies (and reporting them in general) can be daunting due to precisely this massive amount of analysis decisions involved. Moreover, incorrectly or incompletely reporting such decisions makes it more difficult for other researchers to reproduce or replicate the results, and make a pre-registration less effective. Standardization is important to overcome this challenge. Below I've shared two templates that can help with the preregistration of an EEG study.
 
@@ -40,10 +39,11 @@ Pre-registering EEG studies (and reporting them in general) can be daunting due 
 - [Downloadable and editable version of the template accompanying Paul et al. (2021)](https://docs.google.com/document/d/11VYUez3WXVuXTEZGpoC4sGI-vt24XQH52eLtJxqf7t8/edit)
 
 #### Refs. and a few more papers on the topic
-- Borges, J. L. (1941). El Jardín de senderos que se bifurcan.()Editorial Sur 
+- Borges, J. L. (1941). El Jardín de senderos que se bifurcan. Editorial Sur 
 - Clayson, P. E., Keil, A., & Larson, M. J. (2022). [Open science in human electrophysiology.](https://www.sciencedirect.com/science/article/pii/S0167876022000356) International Journal of Psychophysiology, 174, 43-46.
 - Garrett-Ruffin, S., Hindash, A. C., Kaczkurkin, A. N., Mears, R. P., Morales, S., Paul, K., ... & Keil, A. (2021). [Open science in psychophysiology: An overview of challenges and emerging solutions.](https://reader.elsevier.com/reader/sd/pii/S0167876021000441?token=B585FF3465783EE5B5D34A28FCEA7554E441A1FC3CD97B145D57655425E096D50746C73F1D6DFD0F136A0B7CF44B9256&originRegion=eu-west-1&originCreation=20230322111506) International Journal of Psychophysiology, 162, 69-78.
 - Gelman, A., & Loken, E. (2013). [The garden of forking paths: Why multiple comparisons can be a problem, even when there is no “fishing expedition” or “p-hacking” and the research hypothesis was posited ahead of time.](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) Department of Statistics, Columbia University, 348, 1-17.
+- Kwan & Scheinert (2022). [Everything, Everywhere, All at Once](https://www.imdb.com/title/tt6710474/)
 - Niso, G., Krol, L. R., Combrisson, E., Dubarry, A. S., Elliott, M. A., François, C., ... & Chaumon, M. (2022). [Good scientific practice in EEG and MEG research: Progress and perspectives.](https://www.sciencedirect.com/science/article/pii/S1053811922001859?via%3Dihub) NeuroImage, 257, 119056.
 - Paul, M., Govaart, G. H., & Schettino, A. (2021). [Making ERP research more transparent: guidelines for preregistration.](https://www.sciencedirect.com/science/article/pii/S016787602100074X#bfn0010) International Journal of Psychophysiology, 164, 52-63.
 - Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011 / 2016). [False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant.](https://psycnet.apa.org/record/2015-32022-033)
@@ -62,7 +62,7 @@ Online, free conference (GMT Vienna)<br/>
 How to increase the power of your EEG analyses. <br/>
 12:00 (Lunch seminar - FPPW Dunantlaan 2, Gent, auditorium 3) <br/>
 
-**12-May-23 Anne Keitel (University of Dundee) & Christian Keitel (University of Stirling)** <br/>
+**12-May-23 Anne Keitel (University of Dundee) & Christian Keitel (University of Stirling) & Noor Seijdel (Max Planck Institute for Psycholinguistics)** <br/>
 Frequency tagging and neural entrainment. <br/>
 13:00 - 17:00 (EEG Seminar series, FPPW Dunantlaan 2, Gent)  <br/>
 https://github.com/eeg-ugent/seminars/wiki/EEG-Seminars
