@@ -17,7 +17,7 @@ In ["The garden of forking paths"](https://en.wikipedia.org/wiki/The_Garden_of_F
 
 The story continues: *"...each time a man is confronted with several alternatives, he chooses one and eliminates the others; in the fiction of Ts’ui Pên, he chooses—simultaneously—all of them. He creates, in this way, diverse futures, diverse times which themselves also proliferate and fork."*
 
-The enormous amount of available EEG analysis methods, each in turn confronting us with myriad parameter choices, presents us with our own garden of forking paths, an explosion of "researcher degrees-of-freedom" ([Simmons et al. 2011](https://journals.sagepub.com/doi/10.1177/0956797611417632), [Šoškić et al., 2022](https://www.sciencedirect.com/science/article/pii/S0167876022000356)). 
+The enormous amount of available EEG analysis methods, each in turn confronting us with myriad parameter choices, presents us with our own garden of forking paths, an explosion of "researcher degrees-of-freedom" ([Simmons et al. 2011](https://journals.sagepub.com/doi/10.1177/0956797611417632), [Šoškić et al., 2022](https://psyarxiv.com/8rjah/)). 
 
 [Gelman & Loken (2013)](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) write: "Researcher degrees of freedom can lead to a multiple comparisons problem, even in settings where researchers perform only a single analysis on their data. The problem is there can be a large number of potential comparisons when the details of data analysis are highly contingent on data."</br> </br>
 
@@ -48,7 +48,7 @@ Pre-registering EEG studies (and reporting them in general) can be daunting due 
 - Paul, M., Govaart, G. H., & Schettino, A. (2021). [Making ERP research more transparent: guidelines for preregistration.](https://www.sciencedirect.com/science/article/pii/S016787602100074X#bfn0010) International Journal of Psychophysiology, 164, 52-63.
 - Simmons, J. P., Nelson, L. D., & Simonsohn, U. (2011 / 2016). [False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant.](https://psycnet.apa.org/record/2015-32022-033)
 - Šoškić, A., Kovic, V., Algermissen, J., Fischer, N. L., Ganis, G., Gau, R., ... & Styles17, S. J. (2023). [ARTEM-IS for ERP: Agreed Reporting Template for EEG Methodology-International Standard for documenting studies on Event-Related Potentials.](https://psyarxiv.com/mq5sy/)<br/>
-- Šoškić, A., Styles, S. J., Kappenman, E. S., & Kovic, V. (2022). [Garden of forking paths in ERP research–effects of varying pre-processing and analysis steps in an N400 experiment.](https://www.sciencedirect.com/science/article/pii/S0167876022000356)
+- Šoškić, A., Styles, S. J., Kappenman, E. S., & Kovic, V. (2022). [Garden of forking paths in ERP research–effects of varying pre-processing and analysis steps in an N400 experiment.](https://psyarxiv.com/8rjah/)
 - Styles, S. J., Ković, V., Ke, H., & Šoškić, A. (2021). [Towards ARTEM-IS: Design guidelines for evidence-based EEG methodology reporting tools.](https://www.sciencedirect.com/science/article/pii/S1053811921009939) NeuroImage, 245, 118721.<br/>
 
 
