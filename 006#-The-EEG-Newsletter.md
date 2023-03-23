@@ -5,7 +5,7 @@ This is where I share news about events happening in our community of EEG resear
 To subscribe, just send me an email or use [this link](https://99c2571c.sibforms.com/serve/MUIEAFx7I5R-eUefBqBz17cQOoGS2nExhijRZN5a0EsD03i5HMV2M-sTuLB7Ocxkez2fHcPKqN8x1GEFC73IqazQlWGn8PMV4YrOjVvOY0R8pU7vsa45bHd5o06MtA6k0hHeGlSOnFzM7q6E7OP9P93vDO79mS-rLTK9JooJmcOrVj83nRC61I3iNTvn21maoVf1whY8KZWCiTzq).
 
 ## In this edition:
-[Everything, Everywhere, All at Once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#toolboxes)<br/>
+[Everything, Everywhere, All at Once (pre-registering an EEG study)](https://github.com/raquellondon/TheEegNewsletter/wiki/006%23-The-EEG-Newsletter#everything-everywhere-all-at-once-pre-registering-an-eeg-study)<br/>
 [Events](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#events)<br/>
 [Vacancies](https://github.com/raquellondon/TheEegNewsletter/wiki/005%23-The-EEG-Newsletter#vacancies)<br/>
 
