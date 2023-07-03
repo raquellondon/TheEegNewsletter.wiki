@@ -12,6 +12,7 @@ This newsletter is where I share news about events happening in our community of
 [010 - The EEG Newsletter - 20-may-23](https://eegnewsletter.substack.com/p/the-eeg-newsletter-10)<br/>
 [011 - The EEG Newsletter - 03-jun-23](https://eegnewsletter.substack.com/p/the-eeg-newsletter-11)<br/>
 [012 - The EEG Newsletter - 15-jun-23](https://eegnewsletter.substack.com/p/the-eeg-newsletter-12)<br/>
+[013 - The EEG Newsletter - 30-jun-23](https://eegnewsletter.substack.com/p/the-eeg-newsletter-13)<br/>
 
 
 
